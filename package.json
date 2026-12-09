@@ -37,8 +37,8 @@
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@typescript-eslint/eslint-plugin": "^8.54.0",
-		"@typescript-eslint/parser": "^8.54.0",
+		"@typescript-eslint/eslint-plugin": "^8.75.0",
+		"@typescript-eslint/parser": "^8.75.0",
 		"eslint": "^9.39.2",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-astro": "^1.5.0",
