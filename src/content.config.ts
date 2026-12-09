@@ -1,5 +1,6 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const blog = defineCollection({
 	// Load Markdown and MDX files in the `src/content/blog/` directory.
@@ -15,7 +16,7 @@ const blog = defineCollection({
 			heroImage: image().optional(),
 			// New fields
 			tags: z.array(z.string()).optional().default([]),
-			zennUrl: z.string().url().optional(),
+			zennUrl: z.url().optional(),
 		}),
 });
 
