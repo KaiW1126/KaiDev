@@ -95,8 +95,9 @@
 	// Theme toggle logic
 	const theme = (() => {
 		// Check localStorage first
-		if (typeof localStorage !== 'undefined' && localStorage.getItem('theme')) {
-			return localStorage.getItem('theme');
+		const storedTheme = typeof localStorage !== 'undefined' ? localStorage.getItem('theme') : null;
+		if (storedTheme) {
+			return storedTheme;
 		}
 		// Fall back to system preference
 		if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
